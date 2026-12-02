@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal website of Nurma.">
+    <title>Nurma — Personal Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">nurma<span>.</span></a>
+
+    <nav class="navigation" id="navigation">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        ◐
+    </button>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="availability">
+                <span class="status-dot"></span>
+                Student · Programmer
+            </p>
+
+            <h1>
+                Hello,<br>
+                I'm <span>Nurma.</span>
+            </h1>
+
+            <p class="hero-description">
+                A curious mind exploring technology,
+                programming and the world around me.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#about" class="button-primary">Discover more</a>
+                <a href="#projects" class="button-text">Explore my work ↗</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85"
+                alt="Modern minimalist architecture"
+            >
+
+            <div class="image-caption">
+                <span>Architecture and perspective</span>
+                <span>Personal collection</span>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>Based in Poland</span>
+            <span>Scroll to explore ↓</span>
+        </div>
+    </section>
+
+
+    <section class="section about" id="about">
+
+        <div class="section-label">A little introduction</div>
+
+        <div class="about-content">
+
+            <h2>About me<span>.</span></h2>
+
+            <div class="about-text">
+                <p class="large-text">
+                    I'm a student with an interest in technology,
+                    creativity and understanding how things work.
+                </p>
+
+                <p>
+                    Currently studying programming at a technical
+                    school in Poland. I enjoy learning new skills,
+                    experimenting with ideas and turning concepts
+                    into real projects.
+                </p>
+
+                <p>
+                    I believe that curiosity, consistency and
+                    experience are the best ways to grow.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="about-photo">
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85"
+                alt="Minimalist creative workspace"
+                loading="lazy"
+            >
+        </div>
+
+    </section>
+
+
+    <section class="section interests" id="interests">
+
+        <div class="section-label">What keeps me curious</div>
+
+        <h2>Things I'm into<span>.</span></h2>
+
+        <div class="interest-grid">
+
+            <article class="interest-item">
+                <div>
+                    <h3>Technology</h3>
+                    <p>Programming, artificial intelligence and new technologies.</p>
+                </div>
+                <span>↗</span>
+            </article>
+
+            <article class="interest-item">
+                <div>
+                    <h3>Languages</h3>
+                    <p>English, Polish and German. Learning to communicate with the world.</p>
+                </div>
+                <span>↗</span>
+            </article>
+
+            <article class="interest-item">
+                <div>
+                    <h3>World & Society</h3>
+                    <p>History, international relations and different cultures.</p>
+                </div>
+                <span>↗</span>
+            </article>
+
+            <article class="interest-item">
+                <div>
+                    <h3>Personal Growth</h3>
+                    <p>Discipline, fitness, new experiences and self-development.</p>
+                </div>
+                <span>↗</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="section projects" id="projects">
+
+        <div class="section-label">Things I've been working on</div>
+
+        <h2>Selected projects<span>.</span></h2>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
+                        alt="Laptop and digital workspace"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>Fake or Fact</h3>
+                        <p>A project exploring information, facts and critical thinking.</p>
+                    </div>
+                    <span>Web project</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85"
+                        alt="Electronics and computer hardware"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>Arduino Experiments</h3>
+                        <p>Learning through electronics and practical experiments.</p>
+                    </div>
+                    <span>Electronics</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+                        alt="Web development workspace"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>Personal Website</h3>
+                        <p>A small corner of the internet built from scratch.</p>
+                    </div>
+                    <span>Web design</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="section learning">
+
+        <div class="section-label">Always learning</div>
+
+        <div class="learning-content">
+
+            <h2>Currently<br>exploring<span>.</span></h2>
+
+            <div class="learning-list">
+
+                <div>
+                    <span>Programming</span>
+                    <span>Python · HTML · CSS · JavaScript</span>
+                </div>
+
+                <div>
+                    <span>Languages</span>
+                    <span>English · Polish · German</span>
+                </div>
+
+                <div>
+                    <span>Technology</span>
+                    <span>Artificial intelligence · Arduino</span>
+                </div>
+
+                <div>
+                    <span>Knowledge</span>
+                    <span>History · International relations</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="quote-section">
+
+        <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85"
+            alt="Quiet natural landscape"
+            loading="lazy"
+        >
+
+        <div class="quote-overlay">
+            <p>Stay curious. Keep learning. Build something meaningful.</p>
+            <span>A PERSONAL REMINDER</span>
+        </div>
+
+    </section>
+
+
+    <section class="section contact" id="contact">
+
+        <div class="section-label">The next chapter</div>
+
+        <h2>
+            Still figuring<br>
+            things <span>out.</span>
+        </h2>
+
+        <div class="contact-bottom">
+
+            <p>
+                This is just the beginning. More ideas,
+                experiments and projects will come.
+            </p>
+
+            <a href="mailto:hello@example.com" class="contact-link">
+                Get in touch ↗
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+    <a href="#" class="logo">nurma<span>.</span></a>
+    <p>Designed and built with curiosity.</p>
+    <span>Personal website</span>
+</footer>
+
+</body>
+</html>
